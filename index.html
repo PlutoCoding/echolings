@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Echolings</title>
+<meta name="theme-color" content="#120f2b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Echolings">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1>Echolings</h1><p>Every sound has a creature inside it.</p></header>
+  <section id="stage">
+    <canvas id="pet" width="640" height="640" aria-label="Your echoling"></canvas>
+    <div id="card" hidden>
+      <h2 id="name"></h2>
+      <p id="tag"></p>
+      <div id="stats"></div>
+      <div class="row">
+        <button id="cry">Cry</button>
+        <button id="orig">Original sound</button>
+        <button id="share">Share</button>
+        <button id="keep" hidden>Keep it</button>
+        <button id="free">Release</button>
+      </div>
+    </div>
+  </section>
+  <p id="msg" role="status">Record a kettle, a dog, a creaky door…</p>
+  <button id="rec">Catch a sound</button>
+  <h3>Collection <span id="count"></span></h3>
+  <div id="grid"></div>
+</main>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
